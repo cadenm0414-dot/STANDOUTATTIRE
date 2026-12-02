@@ -4,8 +4,8 @@
 * { box-sizing: border-box; }
 body { margin: 0; font-family: system-ui, sans-serif; line-height: 1.6; color: var(--ink); background: var(--paper); }
 .wrap { width: min(100% - 2rem, 64rem); margin-inline: auto; padding-block: 1rem; }
-h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.15; }
-h2 { line-height: 1.25; }
+h1 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 2.1; }
+h2 { line-height: 2.1; }
 a { color: var(--accent); text-underline-offset: 0.2em; }
 /* NAVIGATION: flex-wrap keeps links usable when the window is narrow. */
 nav { display: flex; flex-wrap: wrap; gap: 1rem; }
